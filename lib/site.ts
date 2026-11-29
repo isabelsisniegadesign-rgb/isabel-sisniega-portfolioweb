@@ -1,23 +1,24 @@
 export const SITE = {
   name: 'Isabel Sisniega',
   email: 'isabel.sisniega.design@gmail.com',
-  instagram: 'https://instagram.com/soyvallisa',
-  instagramHandle: '@soyvallisa',
+  instagram: 'https://www.instagram.com/isa_sisniega?knvt=b2s0enQzcTZwcjM0&utm_source=qr',
+  instagramHandle: '@isa_sisniega',
+  linkedin: 'https://www.linkedin.com/in/isabel-sisniega-94b771387?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
+  behance: 'https://www.behance.net/isabelsisniega',
   calendlyUrl: 'https://calendly.com/isabel-sisniega-design/30min',
 }
 
 export const NAV_LINKS = [
   { href: '/#inicio', label: 'Inicio' },
-  { href: '/#servicios', label: 'Servicios' },
   { href: '/#portfolio', label: 'Portfolio' },
   { href: '/#formacion', label: 'Sobre mí' },
   { href: '/#testimonios', label: 'Testimonios' },
   { href: '/#contacto', label: 'Contacto' },
 ]
 
-export type Category = 'Branding' | 'Redes sociales' | 'Motion Graphics' | 'Diseño editorial'
+export type Category = 'Branding' | 'Motion Graphics' | 'Diseño editorial'
 
-export const CATEGORIES: Category[] = ['Branding', 'Redes sociales', 'Motion Graphics', 'Diseño editorial']
+export const CATEGORIES: Category[] = ['Branding', 'Motion Graphics', 'Diseño editorial']
 
 export type GalleryItem = { src: string; alt: string; caption?: string }
 
@@ -47,7 +48,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     tagline:
       'Identidad de marca personal con una estética artesanal-digital: el proyecto donde pruebo sin encargo y sin límites.',
-    categories: ['Branding', 'Motion Graphics', 'Redes sociales'],
+    categories: ['Branding', 'Motion Graphics'],
     cover: '/images/brand-board.webp',
     coverAlt: 'Brandboard de Vallisa con logotipo, paleta cromática y aplicaciones',
     meta: [
@@ -163,7 +164,7 @@ export const PROJECTS: Project[] = [
     name: 'Café UMO',
     year: '2025',
     tagline: 'Marca e imagen para una cafetería de especialidad, desde el logotipo hasta el packaging.',
-    categories: ['Branding', 'Redes sociales'],
+    categories: ['Branding'],
     cover: '/images/packaging-aplicaciones.webp',
     coverAlt: 'Packaging y aplicaciones de la marca Café UMO',
     meta: [
@@ -328,6 +329,30 @@ export const EDUCATION = [
       'Mi interés por el diseño comenzó a través de la ilustración y de la creación de mi propio poemario, que me impulsó a estudiar Diseño Digital.',
   },
   {
+    period: '2026',
+    status: 'Formación complementaria',
+    title: 'Curso Universitario Avanzado en Adobe Creative',
+    place: 'Universidad Internacional de La Rioja (UNIR)',
+    description:
+      'Especialización en Adobe InDesign, Illustrator y Photoshop.',
+  },
+  {
+    period: '2026',
+    status: 'Formación complementaria',
+    title: 'Certificado en Desarrollo Profesional',
+    place: 'Universidad Internacional de La Rioja (UNIR)',
+    description:
+      'Formación complementaria en desarrollo de competencias profesionales.',
+  },
+  {
+    period: '2026',
+    status: 'Proyecto universitario',
+    title: 'Lab Design Project',
+    place: 'Universidad Internacional de La Rioja (UNIR)',
+    description:
+      'Proyecto práctico de diseño desarrollado en el entorno universitario.',
+  },
+  {
     period: 'En curso',
     status: 'Formación universitaria',
     title: 'Grado en Diseño Digital',
@@ -353,12 +378,12 @@ export const EDUCATION = [
 ]
 
 export const TOOLS = [
-  { short: 'Ai', name: 'Illustrator', level: 'Avanzado', value: 100 },
-  { short: 'Ps', name: 'Photoshop', level: 'Avanzado', value: 100 },
-  { short: 'Id', name: 'InDesign', level: 'Avanzado', value: 100 },
-  { short: 'Ae', name: 'After Effects', level: 'Intermedio', value: 50 },
-  { short: 'Cc', name: 'CapCut', level: 'Intermedio', value: 50 },
-  { short: 'Pr', name: 'Premiere Pro', level: 'Básico', value: 25 },
+  { short: 'Ai', name: 'Illustrator', color: '#FF9A00' },
+  { short: 'Ps', name: 'Photoshop', color: '#31A8FF' },
+  { short: 'Id', name: 'InDesign', color: '#FF3366' },
+  { short: 'Ae', name: 'After Effects', color: '#9999FF' },
+  { short: 'Pr', name: 'Premiere Pro', color: '#9999FF' },
+  { short: 'Cc', name: 'CapCut', color: '#292929' },
 ]
 
 export type Testimonial = {

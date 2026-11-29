@@ -23,7 +23,7 @@
   --border: #d8d6d2;
   --input: #c8c7c7;
   --ring: #9b6cdc;
-  --radius: 0.75rem;
+  --radius: 0rem;
 }
 
 @theme inline {
@@ -131,4 +131,68 @@
     transform: none;
     transition: none;
   }
+}
+
+@keyframes hero-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes hero-from-left {
+  from { opacity: 0; transform: translateX(-6rem); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes hero-from-right {
+  from { opacity: 0; transform: translateX(6rem); }
+  to { opacity: 1; transform: none; }
+}
+.hero-photo { animation: hero-fade 1.4s ease-out both; }
+.hero-name { animation: hero-from-left 1s cubic-bezier(0.22, 1, 0.36, 1) 0.5s both; }
+.hero-btn { animation: hero-from-right 1s cubic-bezier(0.22, 1, 0.36, 1) both; animation-delay: var(--d, 0.7s); }
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo, .hero-name, .hero-btn { animation: none; }
+}
+/* Ajustes generales para móviles */
+@media (max-width: 640px) {
+  html {
+    scroll-padding-top: 4rem;
+  }
+
+  body {
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+
+  h1,
+  h2,
+  h3 {
+    overflow-wrap: break-word;
+  }
+
+  .marquee-track {
+    animation-duration: 30s;
+  }
+
+  .vallisa-row {
+    animation-duration: 55s;
+  }
+
+  .hero-photo {
+    animation-duration: 1s;
+  }
+
+  .hero-name,
+  .hero-btn {
+    animation-duration: 0.8s;
+  }
+}
+
+/* Evitar desbordamientos en pantallas pequeñas */
+* {
+  min-width: 0;
 }

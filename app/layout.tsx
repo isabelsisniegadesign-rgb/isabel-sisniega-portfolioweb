@@ -8,7 +8,7 @@ const jetbrains = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrai
 
 export const metadata: Metadata = {
   title: {
-    default: 'Isabel Sisniega — Diseñadora digital',
+    default: 'Isabel Sisniega — Estudiante de Diseñadora digital (UNIR)',
     template: '%s — Isabel Sisniega',
   },
   description:

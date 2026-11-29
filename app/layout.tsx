@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     apple: '/apple-icon.png',
   },
   openGraph: {
-    title: 'Isabel Sisniega — Diseñadora digital',
+    title: 'Isabel Sisniega — Estudiante de Diseño digital',
     description: 'Branding, motion graphics y diseño editorial.',
     locale: 'es_ES',
     type: 'website',

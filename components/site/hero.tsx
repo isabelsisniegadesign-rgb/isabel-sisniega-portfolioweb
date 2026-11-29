@@ -12,7 +12,7 @@ export function Hero() {
   return (
     <section id="inicio" aria-labelledby="hero-title" className="mx-auto max-w-7xl overflow-x-clip px-4 pb-12 pt-8 md:px-10 md:pb-20 md:pt-16">
       <h1 id="hero-title" className="sr-only">
-        Isabel Sisniega, diseñadora digital
+        Isabel Sisniega, Estudiante de Diseño Digital
       </h1>
 
       <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] items-center gap-x-3 gap-y-6 lg:grid-cols-[1fr_340px_1fr] lg:gap-8">

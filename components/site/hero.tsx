@@ -27,7 +27,7 @@ export function Hero() {
             Sisniega
           </p>
           <p className="mt-3 text-base font-medium text-muted-foreground md:mt-5 md:text-2xl">
-            Diseñadora digital
+            Estuandiante de Diseño Digital
           </p>
         </div>
 

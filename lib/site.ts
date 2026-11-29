@@ -320,14 +320,29 @@ export const SERVICES: Service[] = [
 ]
 
 export const EDUCATION = [
-  {
-    period: '2022',
-    status: 'El origen',
-    title: 'Ilustración y poemario propio',
-    place: 'Proyecto personal',
+ {
+    period: 'En curso',
+    status: 'Formación universitaria',
+    title: 'Grado en Diseño Digital',
+    place: 'Universidad Internacional de La Rioja (UNIR)',
     description:
-      'Mi interés por el diseño comenzó a través de la ilustración y de la creación de mi propio poemario, que me impulsó a estudiar Diseño Digital.',
+      'Fundamentos de diseño, tipografía, interacción y proyectos aplicados.',
   },
+  {
+    period: 'En curso',
+    status: 'Formación especializada',
+    title: 'Creator Club',
+    place: 'Diego NXT',
+    description: 'Programa especializado en vídeo y contenido digital: narrativa, producción y edición para plataformas.',
+  },
+  {
+    period: 'En curso',
+    status: 'Formación especializada',
+    title: 'Content Agency Accelerator',
+    place: 'Diego NXT',
+    description:
+      'Formación avanzada en edición de vídeo y creación de contenido digital, orientada a técnicas y recursos de edición más avanzados.',
+  }, 
   {
     period: '2026',
     status: 'Formación complementaria',
@@ -353,28 +368,14 @@ export const EDUCATION = [
       'Proyecto práctico de diseño desarrollado en el entorno universitario.',
   },
   {
-    period: 'En curso',
-    status: 'Formación universitaria',
-    title: 'Grado en Diseño Digital',
-    place: 'Universidad Internacional de La Rioja (UNIR)',
+    period: '2022',
+    status: 'El origen',
+    title: 'Ilustración y poemario propio',
+    place: 'Proyecto personal',
     description:
-      'Fundamentos de diseño, tipografía, interacción y proyectos aplicados.',
+      'Mi interés por el diseño comenzó a través de la ilustración y de la creación de mi propio poemario, que me impulsó a estudiar Diseño Digital.',
   },
-  {
-    period: 'En curso',
-    status: 'Formación especializada',
-    title: 'Creator Club',
-    place: 'Diego NXT',
-    description: 'Programa especializado en vídeo y contenido digital: narrativa, producción y edición para plataformas.',
-  },
-  {
-    period: 'En curso',
-    status: 'Formación especializada',
-    title: 'Content Agency Accelerator',
-    place: 'Diego NXT',
-    description:
-      'Formación avanzada en edición de vídeo y creación de contenido digital, orientada a técnicas y recursos de edición más avanzados.',
-  },
+  
 ]
 
 export const TOOLS = [

@@ -60,7 +60,8 @@ export function Portfolio() {
         {PROJECTS.map((p) => {
           const l = LAYOUT[p.slug] ?? FALLBACK
           const dim = filter !== 'Todos' && !p.categories.includes(filter)
-          return (
+          if (dim) return null
+            return (
             <li key={p.slug} className={cn(l.col, 'transition-opacity duration-500', dim && 'pointer-events-none opacity-15')}>
               <Link href={`/proyectos/${p.slug}`} className="group block" tabIndex={dim ? -1 : 0}>
                 <div className={cn('relative overflow-hidden bg-card', l.ratio)}>

@@ -140,6 +140,7 @@ pills.forEach((p, i) => {
         </ul>
 
       </div>
+      <div className="h-24 lg:h-40" />
     </section>
   )
 }

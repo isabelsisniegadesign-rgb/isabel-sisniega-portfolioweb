@@ -11,7 +11,8 @@ export function Hero() {
 useEffect(() => {
   const section = document.getElementById('inicio')
   if (!section) return
-  const grande = window.matchMedia('(min-width: 1024px)')
+  const calmo = window.matchMedia('(prefers-reduced-motion: reduce)')
+if (calmo.matches) return
   const calmo = window.matchMedia('(prefers-reduced-motion: reduce)')
   if (!grande.matches || calmo.matches) return
 
@@ -22,7 +23,13 @@ useEffect(() => {
     const speed = 35 + Math.random() * 30
     return { x: 0, y: 0, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed }
   })
-
+pills.forEach((p, i) => {
+  p.addEventListener('pointerdown', () => {
+    const a = Math.random() * Math.PI * 2
+    state[i].vx = Math.cos(a) * 450
+    state[i].vy = Math.sin(a) * 450
+  })
+})
   let last = performance.now()
   let frame = 0
 

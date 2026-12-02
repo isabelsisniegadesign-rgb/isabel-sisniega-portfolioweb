@@ -16,9 +16,9 @@ export const NAV_LINKS = [
   { href: '/#contacto', label: 'Contacto' },
 ]
 
-export type Category = 'Branding' | 'Motion Graphics' | 'Diseño editorial'
+export type Category = 'Branding' | 'Motion Graphics' | 'Diseño editorial' | 'Ilustración'
 
-export const CATEGORIES: Category[] = ['Branding', 'Motion Graphics', 'Diseño editorial']
+export const CATEGORIES: Category[] = ['Branding', 'Motion Graphics', 'Diseño editorial','Ilustración']
 
 export type GalleryItem = { src: string; alt: string; caption?: string }
 
@@ -218,7 +218,39 @@ export const PROJECTS: Project[] = [
       { src: '/images/pagina-shinrin-yoku.webp', alt: 'Página ilustrada Shinrin-yoku', caption: 'Shinrin-yoku' },
     ],
   },
-]
+  {
+    slug: 'retrato-vectorial',
+    name: 'Retrato vectorial',
+    year: '2026',
+    tagline: 'Reinterpretación pop de un retrato fotográfico mediante formas vectoriales y una paleta cromática vibrante.',
+    categories: ['Ilustración'],
+    cover: '/images/retrato-vectorial.jpg',
+    coverAlt: 'Retrato vectorial pop con tonos amarillos, rosas, violetas y azules',
+    meta: [
+      { label: 'Disciplina', value: 'Ilustración' },
+      { label: 'Año', value: '2026' },
+      { label: 'Mi papel', value: 'Ilustración y vectorización' },
+      { label: 'Herramientas', value: 'Adobe Illustrator' },
+    ],
+    intro: [
+      'Una reinterpretación gráfica de un retrato fotográfico mediante la herramienta pluma y el uso de formas vectoriales.',
+    ],
+    necesidad:
+      'Explorar la construcción de un retrato a través de planos de color, luces y sombras.',
+    proceso:
+      'Vectorización de los rasgos principales y construcción del volumen mediante una paleta de amarillos, rosas, violetas y azules.',
+    solucion:
+      'Una ilustración de estética pop, con formas definidas, contrastes marcados y un lenguaje visual estilo pop.',
+    resultado:
+      'Un retrato que transforma la fotografía original en una composición gráfica con mi toque personal.',
+    gallery: [
+      {
+        src: '/images/retrato-vectorial.jpg',
+        alt: 'Ilustración completa del retrato vectorial',
+        caption: 'Retrato vectorial',
+      },
+    ],
+  },]
 
 export function getProject(slug: string) {
   return PROJECTS.find((p) => p.slug === slug)

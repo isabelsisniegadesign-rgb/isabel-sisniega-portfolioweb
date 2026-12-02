@@ -256,7 +256,8 @@ gallery: [
     caption: 'Fotografía original',
   },
 ],
-
+ },
+]
 
 export function getProject(slug: string) {
   return PROJECTS.find((p) => p.slug === slug)

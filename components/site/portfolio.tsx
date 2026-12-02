@@ -15,6 +15,7 @@ const LAYOUT: Record<string, { col: string; ratio: string }> = {
   agnexo: { col: 'md:col-span-5 md:mt-24', ratio: 'aspect-[4/3]' },
   'cafe-umo': { col: 'md:col-span-5', ratio: 'aspect-[4/3]' },
   poemario: { col: 'md:col-span-7 md:mt-24', ratio: 'aspect-[3129/1417]' },
+  'retrato-vectorial': { col: 'md:col-span-5', ratio: 'aspect-[3/4]' },
 }
 const FALLBACK = { col: 'md:col-span-6', ratio: 'aspect-[4/3]' }
 

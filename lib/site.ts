@@ -246,7 +246,7 @@ export const PROJECTS: Project[] = [
     
 gallery: [
   {
-    src: '/images/retrato-vectorial.jpg',
+    src: '/images/retrato-vectorial.jpg.JPG',
     alt: 'Ilustración vectorial pop del retrato',
     caption: 'Ilustración final',
   },

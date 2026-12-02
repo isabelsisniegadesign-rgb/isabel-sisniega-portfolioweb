@@ -32,10 +32,7 @@ export function Hero() {
         </div>
 
         <div className="hero-photo relative isolate aspect-[4/5] w-full max-w-[340px] justify-self-center lg:row-auto">
-  <div
-    aria-hidden="true"
-    className="absolute -inset-10 -z-10 rounded-full bg-[radial-gradient(circle_at_center,#B47CFF_0%,#2E3A59_45%,transparent_70%)] opacity-70 blur-3xl"
-  />
+ 
   <Image
     src="/images/retrato-vectorial.jpg.JPG"
     alt="Retrato vectorial de Isabel Sisniega"

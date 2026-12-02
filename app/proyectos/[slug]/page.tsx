@@ -35,7 +35,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
     { label: 'Solución', text: project.solucion },
     { label: 'Resultado', text: project.resultado },
   ]
-
+const isRetrato = project.slug === 'retrato-vectorial'
   return (
     <>
       <ScrollToTop />
@@ -137,12 +137,12 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                 ].map((sources) => sources.map((source) => project.gallery.find((item) => item.src === source)).filter((item): item is NonNullable<typeof item> => Boolean(item)))}
               />
             ) : (
-              <ul className="columns-1 gap-6 sm:columns-2 lg:columns-3 [&>li]:mb-6">
+              <ul className={isRetrato ? 'mx-auto grid max-w-3xl grid-cols-1 gap-6 sm:grid-cols-2' : 'columns-1 gap-6 sm:columns-2 lg:columns-3 [&>li]:mb-6'}>
                 {project.gallery.map((g) => (
                   <li key={g.src} className="break-inside-avoid">
                     <figure>
-                      <div className="overflow-hidden rounded-2xl bg-card">
-                        <Image src={g.src || '/placeholder.svg'} alt={g.alt} width={1200} height={900} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="h-auto w-full" />
+                      <div className={isRetrato ? 'aspect-[3/4] overflow-hidden rounded-2xl bg-card' : 'overflow-hidden rounded-2xl bg-card'}>
+                        <Image src={g.src || '/placeholder.svg'} alt={g.alt} width={1200} height={900} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className={isRetrato ? 'h-full w-full object-cover' : undefined} />
                       </div>
                       {g.caption && <figcaption className="mt-3 text-sm text-muted-foreground">{g.caption}</figcaption>}
                     </figure>

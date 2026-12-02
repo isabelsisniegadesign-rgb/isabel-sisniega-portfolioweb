@@ -224,7 +224,7 @@ export const PROJECTS: Project[] = [
     year: '2026',
     tagline: 'Reinterpretación pop de un retrato fotográfico mediante formas vectoriales y una paleta cromática vibrante.',
     categories: ['Ilustración'],
-    cover: '/images/retrato-vectorial.jpg',
+    cover: '/images/retrato-vectorial.jpg.JPG',
     coverAlt: 'Retrato vectorial pop con tonos amarillos, rosas, violetas y azules',
     meta: [
       { label: 'Disciplina', value: 'Ilustración' },

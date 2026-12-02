@@ -9,6 +9,7 @@ import { MotionVideo } from '@/components/site/motion-video'
 import { ButtonLink, Eyebrow } from '@/components/site/primitives'
 import { ScrollToTop } from '../scroll-to-top'
 import { VallisaGallery } from '../vallisa-gallery'
+import { ZoomImage } from '../zoom-image'
 
 export function generateStaticParams() {
   return PROJECTS.map((p) => ({ slug: p.slug }))
@@ -62,7 +63,7 @@ const isRetrato = project.slug === 'retrato-vectorial'
 
           <div className="mx-auto max-w-7xl px-5 md:px-10">
             <div className="relative aspect-[16/10] overflow-hidden rounded-[2rem] bg-card">
-              <Image src={project.cover || '/placeholder.svg'} alt={project.coverAlt} fill priority sizes="100vw" className="object-contain p-6 md:p-14" />
+              <ZoomImage src={project.cover || '/placeholder.svg'} alt={project.coverAlt} />
             </div>
 
             <dl className="mt-10 grid grid-cols-2 gap-6 border-b border-border pb-10 md:grid-cols-4">

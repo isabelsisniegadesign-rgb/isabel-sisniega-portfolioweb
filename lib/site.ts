@@ -243,14 +243,20 @@ export const PROJECTS: Project[] = [
       'Una ilustración de estética pop, con formas definidas, contrastes marcados y un lenguaje visual estilo pop.',
     resultado:
       'Un retrato que transforma la fotografía original en una composición gráfica con mi toque personal.',
-    gallery: [
-      {
-        src: '/images/retrato-vectorial.jpg',
-        alt: 'Ilustración completa del retrato vectorial',
-        caption: 'Retrato vectorial',
-      },
-    ],
-  },]
+    
+gallery: [
+  {
+    src: '/images/retrato-vectorial.jpg',
+    alt: 'Ilustración vectorial pop del retrato',
+    caption: 'Ilustración final',
+  },
+  {
+    src: '/images/retrato-original.jpg',
+    alt: 'Fotografía original utilizada como referencia',
+    caption: 'Fotografía original',
+  },
+],
+]
 
 export function getProject(slug: string) {
   return PROJECTS.find((p) => p.slug === slug)

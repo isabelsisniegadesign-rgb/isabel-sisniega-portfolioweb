@@ -31,16 +31,20 @@ export function Hero() {
           </p>
         </div>
 
-        <div className="hero-photo relative aspect-[4/5] w-full max-w-[340px] justify-self-center bg-card lg:row-auto">
-          <Image
-            src="/images/isabel-retrato.webp"
-            alt="Retrato de Isabel Sisniega"
-            fill
-            priority
-            sizes="(min-width: 1024px) 340px, 45vw"
-            className="object-cover"
-          />
-        </div>
+        <div className="hero-photo relative isolate aspect-[4/5] w-full max-w-[340px] justify-self-center lg:row-auto">
+  <div
+    aria-hidden="true"
+    className="absolute -inset-10 -z-10 rounded-full bg-[radial-gradient(circle_at_center,#B47CFF_0%,#2E3A59_45%,transparent_70%)] opacity-40 blur-3xl"
+  />
+  <Image
+    src="/images/retrato-vectorial.jpg.JPG"
+    alt="Retrato vectorial de Isabel Sisniega"
+    fill
+    priority
+    sizes="(min-width: 1024px) 340px, 45vw"
+    className="object-cover"
+  />
+</div>
 
         <ul className="flex flex-col items-start justify-center gap-3 lg:items-start lg:gap-4">
           {CATEGORIES.map((c, i) => (

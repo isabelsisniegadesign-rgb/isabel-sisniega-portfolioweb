@@ -13,9 +13,7 @@ useEffect(() => {
   if (!section) return
   const calmo = window.matchMedia('(prefers-reduced-motion: reduce)')
 if (calmo.matches) return
-  const calmo = window.matchMedia('(prefers-reduced-motion: reduce)')
-  if (!grande.matches || calmo.matches) return
-
+  
   const pills = Array.from(section.querySelectorAll<HTMLElement>('.hero-btn'))
   const obstacles = Array.from(section.querySelectorAll<HTMLElement>('.hero-name, .hero-photo'))
   const state = pills.map(() => {
